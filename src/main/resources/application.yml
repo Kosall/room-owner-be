@@ -39,6 +39,15 @@ app:
    poll-interval-ms: 1000
    max-batch: 100
    max-attempts: 12
-   retention-days: 14  
+   retention-days: 14
+storage:
+  minio:
+    endpoint: http://localhost:9000
+    accessKey: kosaladmin
+    secretKey: admin854852
+    bucket: room-media
+    publicBaseUrl: http://localhost:9000
+    maxFilesPerRoom: 10
+    maxFileSizeBytes: 5000000   
 server:
   port: 8085
